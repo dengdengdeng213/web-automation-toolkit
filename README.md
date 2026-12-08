@@ -1,5 +1,7 @@
 # 浏览器任务执行器（web-automation-toolkit）
 
+![check](https://github.com/dengdengdeng213/web-automation-toolkit/actions/workflows/check.yml/badge.svg)
+
 把「浏览器自动化脚本」做成能长期跑的东西，而不是一次性脚本。四个模块，加起来约 1,100 行、零前端框架、零后端框架。
 
 | 模块 | 文件 | 行数 | 解决什么 |
