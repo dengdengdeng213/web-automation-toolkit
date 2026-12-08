@@ -1,0 +1,15 @@
+{
+  "name": "web-automation-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "浏览器自动化工具箱：浏览器自适配 + 可断点续跑的任务执行器 + 滑块验证码轨迹 + 零依赖本地控制台",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "ui": "node src/server.mjs",
+    "start": "node src/server.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.64.0"
+  }
+}
